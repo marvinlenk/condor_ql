@@ -4,7 +4,7 @@ from datetime import datetime
 
 # parse flags
 parser = argparse.ArgumentParser(description='''Fetches the json output of condor_q and presents it in a nice way.''')
-parser.add_argument('--version', action='version', version='%(prog)s 2.1, 23 May 2025 by Marvin Lenk; -b batch view and -p by Sagnik Ghosh')
+parser.add_argument('--version', action='version', version='%(prog)s 2.2, 26 Dec 2026 by Marvin Lenk; -b batch view and -p by Sagnik Ghosh')
 parser.add_argument("-u", "--user", help="Submitter user name, e.g. s6mxmust")
 parser.add_argument("-s", "--status", help="Current status, 0=Wait, 1=Idle, 2=Run, 3=Rem, 4=Done, 5=Hold, 6=Err, 7=Susp")
 parser.add_argument("-hn", "--hostname", help="Submitting host name, e.g. theo123")
