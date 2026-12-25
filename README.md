@@ -10,6 +10,8 @@ Example output of `condor_ql`:
 Example output of `condor_ql -hi`:
 ![condor_ql_hi_output](https://github.com/marvinlenk/condor_ql/assets/25794829/c47480f5-2762-454d-b6a3-d82ec5751397)
 
+See README_batch.md for information about detailed batch-viewing. Many thanks to Sagnik Ghosh for the addition!
+
 How to get it working on your system:
 1. Copy the `condor_ql` file into a folder of choice (e.g. `~/.local/bin`) OR clone the repo and create a [symlink](https://stackoverflow.com/a/1951752) to `condor_ql` in the desired folder.
 
